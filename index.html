@@ -15,17 +15,25 @@ h1,h2,h3{font-family:"Anton",Impact,"Arial Narrow",sans-serif;font-weight:400;te
 a{color:inherit}
 :focus-visible{outline:3px solid var(--blue);outline-offset:3px}
 .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
-header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:rgba(5,7,11,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:30;background:rgba(5,7,11,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:12px;position:relative}
 
 /* LOGO KOTAK BIRU SS SAJA */
 .logo{display:inline-flex;align-items:center;text-decoration:none;flex-shrink:0}
 .ss-box{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;background:var(--blue);color:#ffffff;font-family:"Anton",Impact,sans-serif;font-weight:400;font-size:1.45rem;letter-spacing:-0.02em;border-radius:5px;box-shadow:0 0 10px rgba(47,123,255,0.3)}
 
-nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;font-weight:600;font-size:.9rem}
-nav a{text-decoration:none;color:var(--mute)}
+/* NAVIGASI & BURGER */
+nav{display:flex;gap:14px;white-space:nowrap;font-weight:600;font-size:.9rem}
+nav a{text-decoration:none;color:var(--mute);transition:color .2s}
 nav a:hover{color:#fff}
-.btn{display:inline-block;background:var(--blue);color:#fff;font-family:"Anton",Impact,sans-serif;text-transform:uppercase;letter-spacing:.05em;padding:12px 24px;text-decoration:none;border:0;clip-path:polygon(0 0,100% 0,calc(100% - 12px) 100%,0 100%);transition:background .2s;flex-shrink:0}
+.header-actions{display:flex;align-items:center;gap:10px;flex-shrink:0}
+.burger{display:none;background:transparent;border:1px solid var(--line);border-radius:5px;width:42px;height:42px;padding:9px;cursor:pointer;flex-direction:column;justify-content:space-between;align-items:center}
+.burger span{display:block;width:100%;height:2px;background:#fff;border-radius:2px;transition:transform .25s,opacity .25s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(8px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
+
+.btn{display:inline-block;background:var(--blue);color:#fff;font-family:"Anton",Impact,sans-serif;text-transform:uppercase;letter-spacing:.05em;padding:10px 20px;text-decoration:none;border:0;clip-path:polygon(0 0,100% 0,calc(100% - 10px) 100%,0 100%);transition:background .2s;flex-shrink:0;font-size:.95rem}
 .btn:hover{background:#5a98ff}
 .btn.alt{background:transparent;border:2px solid var(--blue);clip-path:none}
 .hero{background:radial-gradient(900px 500px at 80% 0,var(--navy2),transparent 70%),linear-gradient(160deg,var(--navy),var(--black) 70%);padding:80px 0 90px;position:relative;overflow:hidden}
@@ -79,8 +87,30 @@ tr:last-child td{border-bottom:0}
 .person .soon{color:var(--mute);font-size:.9rem;margin-top:4px}
 footer{background:#000;border-top:1px solid var(--line);padding:36px 0;color:var(--mute);font-size:.92rem}
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
-@media (max-width:768px){nav{display:none}section{padding:54px 0}.hero{padding:56px 0 70px}}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+
+/* RESPONSIVE: AKTIFKAN BURGER DI LAYAR <= 900PX */
+@media (max-width:900px){
+  .burger{display:flex}
+  nav{
+    display:none;
+    position:absolute;
+    top:64px;
+    left:0;
+    right:0;
+    background:rgba(5,7,11,.98);
+    border-bottom:1px solid var(--line);
+    flex-direction:column;
+    padding:14px 20px;
+    gap:4px;
+    box-shadow:0 12px 24px rgba(0,0,0,.55);
+  }
+  nav.open{display:flex}
+  nav a{padding:10px 6px;border-bottom:1px solid rgba(28,43,82,.6);font-size:1rem}
+  nav a:last-child{border-bottom:0}
+  section{padding:54px 0}
+  .hero{padding:56px 0 70px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.burger span{transition:none}}
 </style>
 </head>
 <body>
@@ -88,7 +118,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
   <a class="logo" href="#atas" aria-label="Sport Safe">
     <span class="ss-box">SS</span>
   </a>
-  <nav aria-label="Menu utama">
+  <nav id="mainNav" aria-label="Menu utama">
     <a href="#jadwal">Jadwal</a>
     <a href="#latihan">Latihan</a>
     <a href="#pemanasan">Pemanasan</a>
@@ -99,7 +129,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
     <a href="#presentasi">Presentasi</a>
     <a href="#kontak">Kontak</a>
   </nav>
-  <a class="btn" href="#kontak">Mulai</a>
+  <div class="header-actions">
+    <a class="btn" href="#kontak">Mulai</a>
+    <button class="burger" id="burgerBtn" type="button" aria-label="Buka menu navigasi" aria-controls="mainNav" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </div>
 </div></header>
 
 <main id="atas">
@@ -557,12 +594,38 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 </div></footer>
 
 <script>
+// Tabs cedera
 document.querySelectorAll('.tabs button').forEach(function(b){
   b.addEventListener('click',function(){
     document.querySelectorAll('.tabs button').forEach(function(x){x.setAttribute('aria-selected',x===b?'true':'false')});
     document.querySelectorAll('.panel').forEach(function(p){p.hidden=p.dataset.p!==b.dataset.t});
   });
 });
+
+// Burger menu responsif
+var burger = document.getElementById('burgerBtn');
+var nav = document.getElementById('mainNav');
+if (burger && nav) {
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? 'Tutup menu navigasi' : 'Buka menu navigasi');
+  });
+  nav.querySelectorAll('a').forEach(function(link){
+    link.addEventListener('click', function(){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded', 'false');
+      burger.setAttribute('aria-label', 'Buka menu navigasi');
+    });
+  });
+  document.addEventListener('click', function(e){
+    if (!nav.contains(e.target) && !burger.contains(e.target)) {
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded', 'false');
+      burger.setAttribute('aria-label', 'Buka menu navigasi');
+    }
+  });
+}
 </script>
 </body>
 </html>
