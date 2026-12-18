@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Sport Safe – Program Latihan Olahraga untuk Pemula (UAS Kelompok 4)</title>
+<title>Sport Safe – Program Latihan Olahraga untuk Pemula</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -18,12 +18,12 @@ a{color:inherit}
 header{position:sticky;top:env(safe-area-inset-top,0px);z-index:30;background:rgba(5,7,11,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:12px;position:relative}
 
-/* LOGO KOTAK BIRU SS SAJA */
+/* LOGO KOTAK BIRU SS */
 .logo{display:inline-flex;align-items:center;text-decoration:none;flex-shrink:0}
 .ss-box{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;background:var(--blue);color:#ffffff;font-family:"Anton",Impact,sans-serif;font-weight:400;font-size:1.45rem;letter-spacing:-0.02em;border-radius:5px;box-shadow:0 0 10px rgba(47,123,255,0.3)}
 
 /* NAVIGASI & BURGER */
-nav{display:flex;gap:14px;white-space:nowrap;font-weight:600;font-size:.9rem}
+nav{display:flex;gap:16px;white-space:nowrap;font-weight:600;font-size:.9rem}
 nav a{text-decoration:none;color:var(--mute);transition:color .2s}
 nav a:hover{color:#fff}
 .header-actions{display:flex;align-items:center;gap:10px;flex-shrink:0}
@@ -33,7 +33,7 @@ nav a:hover{color:#fff}
 .burger[aria-expanded="true"] span:nth-child(2){opacity:0}
 .burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
 
-.btn{display:inline-block;background:var(--blue);color:#fff;font-family:"Anton",Impact,sans-serif;text-transform:uppercase;letter-spacing:.05em;padding:10px 20px;text-decoration:none;border:0;clip-path:polygon(0 0,100% 0,calc(100% - 10px) 100%,0 100%);transition:background .2s;flex-shrink:0;font-size:.95rem}
+.btn{display:inline-block;background:var(--blue);color:#fff;font-family:"Anton",Impact,sans-serif;text-transform:uppercase;letter-spacing:.05em;padding:12px 24px;text-decoration:none;border:0;clip-path:polygon(0 0,100% 0,calc(100% - 10px) 100%,0 100%);transition:background .2s;flex-shrink:0;font-size:.95rem}
 .btn:hover{background:#5a98ff}
 .btn.alt{background:transparent;border:2px solid var(--blue);clip-path:none}
 .hero{background:radial-gradient(900px 500px at 80% 0,var(--navy2),transparent 70%),linear-gradient(160deg,var(--navy),var(--black) 70%);padding:80px 0 90px;position:relative;overflow:hidden}
@@ -48,24 +48,25 @@ nav a:hover{color:#fff}
 section{padding:76px 0}
 section:nth-of-type(even){background:linear-gradient(180deg,var(--navy),#071230)}
 h2{font-size:clamp(2.1rem,5vw,3.3rem);margin-bottom:12px}
-.lead{color:var(--mute);max-width:65ch;margin:0 0 32px}
+.lead{color:var(--mute);max-width:68ch;margin:0 0 32px}
 .grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
 .card{background:rgba(5,7,11,.6);border:1px solid var(--line);border-left:4px solid var(--blue);padding:22px}
 .card h3{font-size:1.35rem;margin-bottom:8px}
 .card p,.card ul{margin:0;color:#c9d4ee;font-size:.98rem}
-.card ul{padding-left:18px;margin-top:6px}
-.card li{margin-bottom:4px}
+.card ul{padding-left:18px;margin-top:8px}
+.card li{margin-bottom:5px}
 .day{display:flex;flex-direction:column;gap:6px}
 .day small{color:var(--blue);font-weight:700;font-size:.9rem;text-transform:uppercase;letter-spacing:.04em}
-.day .detail{margin-top:6px;font-size:.9rem;color:var(--mute);border-top:1px dashed var(--line);padding-top:8px}
-.day.rest{border-left-color:var(--mute);opacity:.9}
+.day .detail{margin-top:auto;font-size:.9rem;color:var(--mute);border-top:1px dashed var(--line);padding-top:8px}
+.day.rest{border-left-color:var(--mute);opacity:.92}
+.subgrid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));margin-top:16px}
 .tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}
 .tabs button{font:inherit;font-weight:600;background:transparent;color:var(--mute);border:1px solid var(--line);padding:10px 18px;cursor:pointer}
 .tabs button[aria-selected="true"]{background:var(--blue);border-color:var(--blue);color:#fff}
 .panel[hidden]{display:none}
 .panel .steps{margin-top:10px}
-.note{margin-top:24px;padding:16px 20px;background:rgba(47,123,255,.1);border:1px solid var(--blue);font-size:.96rem}
-.ref{margin-top:24px;padding:14px 18px;background:rgba(5,7,11,.45);border:1px solid var(--line);border-left:3px solid var(--mute);font-size:.88rem;color:var(--mute)}
+.note{margin-top:20px;padding:16px 20px;background:rgba(47,123,255,.1);border:1px solid var(--blue);font-size:.96rem}
+.ref{margin-top:20px;padding:14px 18px;background:rgba(5,7,11,.45);border:1px solid var(--line);border-left:3px solid var(--mute);font-size:.88rem;color:var(--mute)}
 .ref strong{color:#fff;display:block;margin-bottom:4px;font-size:.82rem;text-transform:uppercase;letter-spacing:.06em}
 .ref a{color:#7eb0ff;text-decoration:underline}
 .ref ul{margin:0;padding-left:18px}
@@ -81,7 +82,6 @@ tr:last-child td{border-bottom:0}
 .avatar{width:52px;height:52px;background:var(--blue);display:grid;place-items:center;font-family:"Anton",Impact,sans-serif;font-size:1.35rem;transform:skewX(-8deg);margin-bottom:6px}
 .person h3{font-size:1.25rem}
 .person .role{color:var(--blue);font-size:.88rem;font-weight:600}
-.person .task{color:#c9d4ee;font-size:.92rem;margin:2px 0 6px}
 .person .tel{font-weight:600;color:#fff;margin:2px 0 10px}
 .person .btn{padding:10px 18px;font-size:.9rem;align-self:flex-start}
 .person .soon{color:var(--mute);font-size:.9rem;margin-top:4px}
@@ -126,7 +126,6 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
     <a href="#pemulihan">Pemulihan</a>
     <a href="#nutrisi">Protein</a>
     <a href="#log-ai">Log AI</a>
-    <a href="#presentasi">Presentasi</a>
     <a href="#kontak">Kontak</a>
   </nav>
   <div class="header-actions">
@@ -145,10 +144,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
   <p>Sport Safe adalah panduan latihan berbasis bukti ilmiah untuk pemula yang ingin hidup lebih sehat dan membentuk tubuh atletis tanpa cedera serta tanpa bingung harus mulai dari mana.</p>
   <div class="cta">
     <a class="btn" href="#jadwal">Lihat jadwal latihan</a>
-    <a class="btn alt" href="#presentasi">Pembagian UAS</a>
+    <a class="btn alt" href="#kontak">Hubungi pelatih</a>
   </div>
   <div class="stats">
-    <div><strong>5</strong><span>Anggota Kelompok 4</span></div>
+    <div><strong>5</strong><span>Personal trainer &amp; cofounder</span></div>
     <div><strong>4 hari</strong><span>Latihan per minggu</span></div>
     <div><strong>6 Artikel</strong><span>Lengkap dengan rujukan</span></div>
   </div>
@@ -157,25 +156,25 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 
 <section id="jadwal"><div class="wrap">
   <h2>Jadwal latihan mingguan</h2>
-  <p class="lead">Empat hari latihan terstruktur dan tiga hari pemulihan. Adaptasi otot terjadi saat pemulihan, sehingga setiap kelompok otot idealnya mendapat jeda minimal 48 jam sebelum dilatih kembali.</p>
+  <p class="lead">Program ini menggunakan pola <strong>4 hari latihan inti + 3 hari pemulihan</strong> (<em>upper/lower &amp; full-body split</em> ramah pemula). Adaptasi kekuatan terjadi saat otot beristirahat, sehingga setiap kelompok otot diberi jeda minimal 48 jam sebelum dilatih kembali.</p>
   <div class="grid">
     <div class="card day">
       <small>Senin · 45 menit</small>
       <h3>Dada &amp; Trisep</h3>
       <p>Push-up (lutut/penuh), dumbbell chest press, dips bangku.</p>
-      <span class="detail">3 set × 10–12 repetisi · Istirahat 60–90 detik</span>
+      <span class="detail">3 set × 10–12 repetisi · Istirahat 60–90 detik · Tempo terkendali</span>
     </div>
     <div class="card day">
       <small>Selasa · 45 menit</small>
       <h3>Punggung &amp; Bisep</h3>
       <p>Dumbbell row, lat pulldown/resistance band pull, dumbbell curl.</p>
-      <span class="detail">3 set × 10–12 repetisi · Jaga punggung netral</span>
+      <span class="detail">3 set × 10–12 repetisi · Jaga tulang belakang netral</span>
     </div>
     <div class="card day rest">
       <small>Rabu · Pemulihan</small>
       <h3>Istirahat aktif</h3>
       <p>Jalan santai 30 menit dan peregangan ringan seluruh tubuh.</p>
-      <span class="detail">Menjaga sirkulasi darah &amp; mengurangi kaku otot</span>
+      <span class="detail">Melancarkan aliran darah &amp; meredakan kaku otot</span>
     </div>
     <div class="card day">
       <small>Kamis · 45 menit</small>
@@ -187,22 +186,40 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
       <small>Jumat · 45 menit</small>
       <h3>Bahu &amp; Full body</h3>
       <p>Shoulder press, lateral raise, burpee ringan tanpa lompat tinggi.</p>
-      <span class="detail">3 set × 10–12 repetisi · Fokus kontrol gerakan</span>
+      <span class="detail">3 set × 10–12 repetisi · Fokus kestabilan bahu &amp; inti</span>
     </div>
     <div class="card day rest">
       <small>Sabtu · 20–30 menit</small>
       <h3>Kardio ringan</h3>
       <p>Jogging santai, bersepeda, atau jalan cepat intensitas sedang.</p>
-      <span class="detail">Uji bicara: masih bisa mengucapkan kalimat pendek</span>
+      <span class="detail">Talk test: masih bisa mengucapkan kalimat pendek</span>
     </div>
     <div class="card day rest">
       <small>Minggu · Penuh</small>
       <h3>Istirahat total</h3>
-      <p>Tidur 7–9 jam, makan gizi seimbang, hidrasi cukup.</p>
-      <span class="detail">Memulihkan energi untuk siklus minggu berikutnya</span>
+      <p>Tidur 7–9 jam, makan gizi seimbang, hidrasi optimal.</p>
+      <span class="detail">Reset energi untuk siklus latihan minggu berikutnya</span>
     </div>
   </div>
-  <div class="note"><strong>Progressive overload:</strong> Pilih beban yang terasa menantang pada 2 repetisi terakhir tanpa mengorbankan postur. Tambah beban atau repetisi secara bertahap tiap 1–2 minggu.</div>
+  <div class="subgrid">
+    <div class="card">
+      <h3>Prinsip Progressive Overload</h3>
+      <p>Agar tubuh terus berkembang tanpa stagnan, tingkatkan tantangan sedikit demi sedikit setiap 1–2 minggu:</p>
+      <ul>
+        <li>Tambah 1–2 repetisi pada beban yang sama hingga mencapai batas atas (12 rep).</li>
+        <li>Setelah terasa ringan, naikkan beban 1–2 kg dan ulangi dari 8–10 repetisi.</li>
+        <li>Jangan menaikkan beban jika postur mulai membungkuk atau goyang.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Aturan Keamanan Pemula</h3>
+      <ul>
+        <li>Selalu atur napas: hembuskan napas saat fase mendorong/mengangkat (<em>exhale on effort</em>), tarik napas saat kembali.</li>
+        <li>Simpan 1–2 repetisi sisa (<em>Reps in Reserve</em>) di setiap set pada 4 minggu pertama.</li>
+        <li>Catat beban dan repetisi di ponsel agar progres mudah dipantau.</li>
+      </ul>
+    </div>
+  </div>
   <div class="ref">
     <strong>Rujukan Artikel:</strong>
     <ul>
@@ -214,45 +231,46 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 
 <section id="latihan"><div class="wrap">
   <h2>Jenis latihan</h2>
-  <p class="lead">Memadukan latihan kekuatan, kardio, dan mobilitas membantu membangun kebugaran menyeluruh sekaligus menurunkan risiko cedera berulang.</p>
+  <p class="lead">Kebugaran yang ideal tidak hanya bertumpu pada satu jenis olahraga. Memadukan latihan kekuatan, kardiovaskular, dan mobilitas membantu membentuk tubuh proporsional, menjaga kesehatan jantung, serta menekan risiko cedera.</p>
   <div class="grid">
     <div class="card">
       <h3>Latihan beban</h3>
-      <p>Meningkatkan massa otot, kepadatan tulang, dan efisiensi metabolisme dengan dumbbell atau resistance band.</p>
+      <p>Meningkatkan massa otot, kepadatan tulang, dan efisiensi metabolisme menggunakan dumbbell atau resistance band.</p>
       <ul>
         <li>Frekuensi: 2–4 kali/minggu</li>
         <li>Pola pemula: 3 set × 10–12 repetisi</li>
-        <li>Tempo: 2 detik turun, 1 detik naik</li>
+        <li>Tempo: 2 detik turun (eksentrik), 1 detik naik</li>
       </ul>
     </div>
     <div class="card">
       <h3>Bodyweight</h3>
-      <p>Menggunakan berat badan sendiri (push-up, squat, plank, lunge) untuk melatih kontrol tubuh tanpa alat mahal.</p>
+      <p>Memanfaatkan berat badan sendiri seperti push-up, squat, plank, dan lunge. Praktis dilakukan di rumah tanpa alat mahal.</p>
       <ul>
-        <li>Mudah diskalakan (misalnya incline push-up)</li>
-        <li>Melatih stabilitas inti &amp; keseimbangan</li>
-        <li>Cocok sebagai fase adaptasi awal</li>
+        <li>Mudah dimodifikasi (misalnya incline push-up)</li>
+        <li>Melatih keseimbangan &amp; koordinasi tubuh</li>
+        <li>Ideal sebagai fase adaptasi 2–4 minggu awal</li>
       </ul>
     </div>
     <div class="card">
       <h3>Kardio</h3>
-      <p>Jalan cepat, jogging, bersepeda, atau lompat tali untuk memperkuat sistem kardiorespirasi dan pengeluaran energi.</p>
+      <p>Jalan cepat, jogging, bersepeda, berenang, atau lompat tali untuk memperkuat jantung dan paru-paru.</p>
       <ul>
-        <li>Acuan umum: 150 menit/minggu intensitas sedang</li>
-        <li>Dapat dipecah menjadi beberapa sesi pendek</li>
-        <li>Sesuaikan permukaan agar sendi tetap nyaman</li>
+        <li>Target umum: 150 menit/minggu intensitas sedang</li>
+        <li>Dapat dibagi menjadi 5 sesi × 30 menit</li>
+        <li>Pilih variasi berdampak rendah bila sendi sensitif</li>
       </ul>
     </div>
     <div class="card">
       <h3>Mobilitas &amp; fleksibilitas</h3>
-      <p>Yoga ringan, latihan sendi, dan peregangan untuk menjaga rentang gerak serta mengimbangi duduk terlalu lama.</p>
+      <p>Yoga ringan, latihan kontrol sendi, dan peregangan untuk menjaga rentang gerak (<em>range of motion</em>).</p>
       <ul>
-        <li>Durasi: 10–15 menit per sesi</li>
-        <li>Membantu kenyamanan bahu, pinggul, dan punggung</li>
-        <li>Mendukung teknik angkat yang lebih aman</li>
+        <li>Durasi cukup 10–15 menit per hari</li>
+        <li>Mengimbangi kebiasaan duduk lama saat kuliah/kerja</li>
+        <li>Membantu teknik squat &amp; angkat lebih aman</li>
       </ul>
     </div>
   </div>
+  <div class="note"><strong>Rekomendasi urutan sesi:</strong> Lakukan pemanasan terlebih dahulu, lanjutkan dengan latihan beban/bodyweight saat tenaga masih penuh, lalu tutup dengan kardio ringan dan pendinginan.</div>
   <div class="ref">
     <strong>Rujukan Artikel:</strong>
     <ul>
@@ -264,20 +282,20 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 
 <section id="pemanasan"><div class="wrap">
   <h2>Jenis pemanasan</h2>
-  <p class="lead">Sisihkan 8–10 menit sebelum latihan inti untuk menaikkan suhu otot, melancarkan aliran darah, dan menyiapkan koordinasi neuromuskular.</p>
+  <p class="lead">Luangkan 8–10 menit sebelum latihan inti. Pemanasan yang benar menaikkan suhu inti tubuh, melancarkan aliran oksigen ke otot, melumasi cairan sinovial sendi, dan menurunkan risiko robekan otot (<em>strain</em>).</p>
   <div class="grid">
     <div class="card">
       <h3>1. Pemanasan umum (3–4 menit)</h3>
-      <p>Menaikkan denyut nadi secara bertahap sampai tubuh terasa hangat.</p>
+      <p>Menaikkan detak jantung secara bertahap sampai tubuh terasa hangat dan mulai berkeringat tipis.</p>
       <ul>
         <li>Jalan cepat atau jogging di tempat 2–3 menit</li>
         <li>Jumping jack tempo ringan 45–60 detik</li>
-        <li>Ayunan lengan ringan sambil melangkah</li>
+        <li>High knees santai tanpa benturan keras</li>
       </ul>
     </div>
     <div class="card">
       <h3>2. Peregangan dinamis (3–4 menit)</h3>
-      <p>Gerakan aktif terkontrol untuk membuka sendi tanpa menahan posisi statis terlalu lama.</p>
+      <p>Gerakan aktif berulang untuk membuka sendi sesuai rentang gerak latihan tanpa menahan posisi diam terlalu lama.</p>
       <ul>
         <li>Arm circle &amp; shoulder roll (10× tiap arah)</li>
         <li>Leg swing depan–belakang dan samping</li>
@@ -286,15 +304,15 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
     </div>
     <div class="card">
       <h3>3. Pemanasan spesifik (2 menit)</h3>
-      <p>Meniru pola gerak latihan utama dengan intensitas sangat rendah sebelum set kerja.</p>
+      <p>Menyiapkan jalur saraf-otot (<em>neuromuscular</em>) persis seperti pola gerakan inti yang akan dilakukan.</p>
       <ul>
-        <li>1–2 set × 8–10 repetisi dengan beban ringan</li>
-        <li>Fokus pada jalur gerak &amp; pernapasan</li>
-        <li>Naikkan beban bertahap</li>
+        <li>1–2 set × 8–10 repetisi dengan beban sangat ringan</li>
+        <li>Fokus pada jalur gerak, keseimbangan, &amp; napas</li>
+        <li>Naikkan beban bertahap menuju set kerja</li>
       </ul>
     </div>
   </div>
-  <div class="note"><strong>Catatan:</strong> Hindari peregangan statis berdurasi panjang tepat sebelum latihan kekuatan maksimal karena dapat mengurangi daya ledak sesaat.</div>
+  <div class="note"><strong>Perbedaan penting:</strong> Gunakan <strong>peregangan dinamis</strong> sebelum latihan dan simpan <strong>peregangan statis</strong> (tahan diam 20–30 detik) untuk fase pendinginan setelah latihan selesai agar kekuatan maksimal otot tetap terjaga.</div>
   <div class="ref">
     <strong>Rujukan Artikel:</strong>
     <ul>
@@ -306,51 +324,51 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 
 <section id="cedera"><div class="wrap">
   <h2>Penanganan cedera umum</h2>
-  <p class="lead">Pilih kategori keluhan untuk melihat langkah awal yang aman sebelum evaluasi tenaga medis.</p>
+  <p class="lead">Pilih kategori keluhan untuk melihat penyebab umum dan langkah pertolongan pertama yang aman bagi pemula sebelum mendapatkan pemeriksaan tenaga medis profesional.</p>
   <div class="tabs" role="tablist" aria-label="Jenis cedera">
-    <button role="tab" aria-selected="true" data-t="0">Keseleo</button>
+    <button role="tab" aria-selected="true" data-t="0">Keseleo (Sprain)</button>
     <button role="tab" aria-selected="false" data-t="1">Nyeri otot (DOMS)</button>
     <button role="tab" aria-selected="false" data-t="2">Kram otot</button>
     <button role="tab" aria-selected="false" data-t="3">Nyeri lutut</button>
   </div>
   <div class="card panel" data-p="0">
     <h3>Keseleo (Sprain)</h3>
-    <p>Peregangan atau robekan ringan ligamen akibat salah tumpuan. Langkah awal umum menggunakan <strong>RICE</strong>:</p>
+    <p>Terjadi ketika ligamen di sekitar sendi (sering di pergelangan kaki atau tangan) meregang berlebihan atau robek ringan akibat salah tumpuan. Terapkan protokol <strong>RICE</strong>:</p>
     <ul class="steps">
-      <li><strong>Rest:</strong> Hentikan aktivitas yang memicu nyeri.</li>
-      <li><strong>Ice:</strong> Kompres dingin terbungkus kain 15–20 menit berkala pada fase awal.</li>
-      <li><strong>Compression:</strong> Balut elastis secukupnya tanpa menghambat aliran darah.</li>
-      <li><strong>Elevation:</strong> Tinggikan area cedera bila memungkinkan.</li>
+      <li><strong>Rest:</strong> Hentikan aktivitas segera dan hindari menumpu beban pada area cedera.</li>
+      <li><strong>Ice:</strong> Kompres es terbungkus kain 15–20 menit setiap 2–3 jam pada 48 jam pertama.</li>
+      <li><strong>Compression:</strong> Balut dengan perban elastis secukupnya (jangan terlalu kencang hingga kesemutan/pucat).</li>
+      <li><strong>Elevation:</strong> Posisikan bagian cedera lebih tinggi dari jantung untuk membantu mengurangi pembengkakan.</li>
     </ul>
   </div>
   <div class="card panel" data-p="1" hidden>
     <h3>Nyeri otot setelah latihan (DOMS)</h3>
-    <p>Rasa pegal atau kaku yang memuncak 24–72 jam setelah latihan baru atau kenaikan volume.</p>
+    <p><em>Delayed Onset Muscle Soreness</em> adalah rasa pegal dan kaku yang muncul 24–72 jam setelah latihan baru atau kenaikan intensitas. Kondisi ini wajar dan menandakan otot sedang beradaptasi, berbeda dari cedera tajam mendadak.</p>
     <ul class="steps">
-      <li>Gunakan gerakan ringan (jalan santai, mobilitas lembut).</li>
-      <li>Jaga hidrasi, asupan protein, dan tidur.</li>
-      <li>Beri jeda pada otot yang sama sampai nyeri mereda.</li>
+      <li>Lakukan pemulihan aktif seperti jalan santai 15–20 menit atau peregangan lembut.</li>
+      <li>Pastikan asupan air, protein, dan tidur cukup untuk mempercepat perbaikan serat otot.</li>
+      <li>Hindari melatih kelompok otot yang sama dengan beban berat sampai rasa kaku mereda.</li>
     </ul>
   </div>
   <div class="card panel" data-p="2" hidden>
     <h3>Kram otot</h3>
-    <p>Kontraksi involunter mendadak yang sering berkaitan dengan kelelahan atau kekurangan cairan/elektrolit.</p>
+    <p>Kontraksi otot mendadak dan terasa menyakitkan yang sering dipicu kelelahan otot, kurang pemanasan, dehidrasi, atau kurangnya elektrolit (natrium, kalium, magnesium).</p>
     <ul class="steps">
-      <li>Hentikan gerakan dan regangkan otot perlahan.</li>
-      <li>Pijat lembut lalu ganti ke kompres hangat bila masih tegang.</li>
-      <li>Penuhi cairan dan elektrolit.</li>
+      <li>Hentikan gerakan dan regangkan otot yang kram secara perlahan (tahan 15–30 detik).</li>
+      <li>Pijat lembut area yang menegang dan gunakan kompres hangat jika kaku masih menetap.</li>
+      <li>Minum air putih atau cairan elektrolit secara bertahap.</li>
     </ul>
   </div>
   <div class="card panel" data-p="3" hidden>
     <h3>Nyeri lutut</h3>
-    <p>Sering dipicu lonjakan beban, teknik squat/lunge kurang tepat, atau kurangnya kekuatan pinggul/paha.</p>
+    <p>Pada pemula, nyeri lutut sering dipicu lonjakan beban terlalu cepat, teknik squat/lunge yang kurang tepat (lutut jatuh ke dalam), atau lemahnya otot pinggul dan paha.</p>
     <ul class="steps">
-      <li>Kurangi variasi lompat atau kedalaman ekstrem sementara.</li>
-      <li>Jaga arah lutut sejalan dengan jari kaki.</li>
-      <li>Bangun kekuatan glute dan quadriceps bertahap.</li>
+      <li>Kurangi sementara gerakan berdampak tinggi seperti lompat dan squat terlalu dalam.</li>
+      <li>Pastikan arah lutut sejajar dengan ujung jari kaki (<em>knee tracking</em>) saat menekuk.</li>
+      <li>Perkuat otot quadriceps dan glute secara bertahap menggunakan glute bridge atau wall sit ringan.</li>
     </ul>
   </div>
-  <div class="note"><strong>Kapan ke dokter:</strong> Bila ada bunyi klik/pop keras, bengkak hebat, ketidakstabilan sendi, mati rasa, atau keluhan tidak membaik dalam beberapa hari. Konten ini bukan pengganti diagnosis medis.</div>
+  <div class="note"><strong>Peringatan medis (Red Flags):</strong> Segera periksa ke dokter atau IGD jika terdengar bunyi "pop" keras saat cedera, nyeri sangat tajam, bengkak parah/memar luas, sendi terasa goyah, mati rasa, atau keluhan tidak membaik setelah 3–5 hari. Informasi ini bersifat edukatif dan bukan pengganti diagnosis medis.</div>
   <div class="ref">
     <strong>Rujukan Artikel:</strong>
     <ul>
@@ -362,25 +380,26 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 
 <section id="pemulihan"><div class="wrap">
   <h2>Pemulihan</h2>
-  <p class="lead">Kualitas pemulihan menentukan seberapa konsisten latihan bisa dijalani tanpa <em>overtraining</em>.</p>
+  <p class="lead">Latihan memberikan rangsangan stres terkontrol, sedangkan pemulihan adalah fase saat tubuh memperbaiki jaringan dan menjadi lebih kuat. Mengabaikan pemulihan dapat memicu <em>overtraining</em>, penurunan imunitas, hingga cedera kronis.</p>
   <div class="grid">
     <div class="card">
       <h3>Tidur 7–9 jam</h3>
-      <p>Mendukung perbaikan jaringan, regulasi hormon, dan kesiapan sistem saraf.</p>
+      <p>Saat tidur nyenyak (<em>deep sleep</em>), tubuh melepaskan hormon pertumbuhan (<em>growth hormone</em>) yang memperbaiki serat otot serta memulihkan fokus sistem saraf.</p>
     </div>
     <div class="card">
-      <h3>Hidrasi</h3>
-      <p>Minum bertahap sepanjang hari; tambah cairan saat cuaca panas atau keringat berlebih.</p>
+      <h3>Hidrasi &amp; elektrolit</h3>
+      <p>Dehidrasi ringan dapat menurunkan performa dan memicu pusing. Targetkan sekitar 2–2,5 liter air per hari, ditambah 300–500 ml ekstra selama latihan.</p>
     </div>
     <div class="card">
-      <h3>Pendinginan</h3>
-      <p>5–10 menit jalan santai dan peregangan statis ringan untuk menurunkan intensitas bertahap.</p>
+      <h3>Pendinginan (Cool-down)</h3>
+      <p>Tutup sesi dengan 5–10 menit jalan santai dan peregangan statis (20–30 detik/otot) untuk menurunkan denyut nadi bertahap.</p>
     </div>
     <div class="card">
-      <h3>Hari istirahat</h3>
-      <p>Hindari melatih otot yang sama dua hari beruntun; sesuaikan volume saat lelah ekstrem.</p>
+      <h3>Manajemen hari libur</h3>
+      <p>Jangan melatih kelompok otot yang sama dua hari berturut-turut. Bila sangat lelah atau kurang tidur, turunkan beban atau ambil istirahat penuh.</p>
     </div>
   </div>
+  <div class="note"><strong>Tanda tubuh butuh istirahat ekstra:</strong> Nyeri sendi yang menetap, detak jantung istirahat meningkat, kualitas tidur memburuk, atau motivasi latihan turun drastis selama beberapa hari berturut-turut.</div>
   <div class="ref">
     <strong>Rujukan Artikel:</strong>
     <ul>
@@ -392,22 +411,23 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 
 <section id="nutrisi"><div class="wrap">
   <h2>Makanan kaya protein</h2>
-  <p class="lead">Sebagai acuan umum latihan kekuatan pemula, <strong>1,2–1,6 g protein/kg BB/hari</strong> dapat dibagi ke 3–4 waktu makan (misalnya 60 kg ≈ 72–96 g/hari).</p>
+  <p class="lead">Protein menyediakan asam amino esensial untuk memperbaiki jaringan otot setelah latihan. Bagi pemula yang aktif latihan kekuatan, acuan umumnya adalah <strong>1,2–1,6 gram protein per kg berat badan per hari</strong>, dibagi merata ke 3–4 waktu makan.</p>
   <div class="grid">
     <div class="card">
-      <h3>Hewani</h3>
+      <h3>Protein hewani</h3>
       <ul>
         <li>Dada ayam tanpa kulit (±31 g / 100 g matang)</li>
-        <li>Telur (±6 g / butir)</li>
-        <li>Tuna, salmon, tongkol (±22–26 g / 100 g)</li>
+        <li>Telur utuh (±6 g / butir)</li>
+        <li>Ikan tuna, salmon, tongkol (±22–26 g / 100 g)</li>
         <li>Daging sapi tanpa lemak (±26 g / 100 g)</li>
       </ul>
     </div>
     <div class="card">
-      <h3>Nabati</h3>
+      <h3>Protein nabati</h3>
       <ul>
         <li>Tempe (±19 g / 100 g) &amp; tahu (±8 g / 100 g)</li>
-        <li>Edamame &amp; kacang-kacangan</li>
+        <li>Edamame &amp; kacang merah</li>
+        <li>Kacang almond / selai kacang tanpa gula</li>
         <li>Oatmeal (±13 g / 100 g kering)</li>
       </ul>
     </div>
@@ -416,18 +436,19 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
       <ul>
         <li>Greek yogurt plain (±10 g / 100 g)</li>
         <li>Keju cottage rendah lemak</li>
-        <li>Susu rendah lemak / kedelai</li>
+        <li>Susu rendah lemak atau susu kedelai</li>
       </ul>
     </div>
     <div class="card">
-      <h3>Pendamping</h3>
+      <h3>Karbohidrat &amp; pendamping</h3>
       <ul>
-        <li>Nasi merah, kentang, atau ubi untuk energi</li>
-        <li>Sayur &amp; buah untuk serat dan mikronutrien</li>
+        <li>Nasi merah, kentang, atau ubi sebagai bahan bakar latihan</li>
+        <li>Sayur &amp; buah untuk serat, vitamin, dan antioksidan</li>
         <li>Alpukat, kacang, atau minyak zaitun untuk lemak sehat</li>
       </ul>
     </div>
   </div>
+  <div class="note"><strong>Contoh simulasi harian (BB 60 kg → target ±72–96 g protein):</strong> Sarapan 2 butir telur + oatmeal (±20 g), makan siang nasi + 100 g dada ayam + sayur (±31 g), camilan Greek yogurt/edamame (±12 g), makan malam 100 g tempe + ikan (±30 g). Total ≈ <strong>93 g protein/hari</strong>.</div>
   <div class="ref">
     <strong>Rujukan Artikel:</strong>
     <ul>
@@ -439,13 +460,13 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 
 <section id="log-ai"><div class="wrap">
   <h2>Log penggunaan AI</h2>
-  <p class="lead">Sebagai bentuk transparansi akademik pada tugas UAS, berikut dokumentasi pemanfaatan AI dalam penyusunan struktur, materi, dan revisi kode website Sport Safe. Seluruh informasi kesehatan dan kode telah ditinjau ulang oleh tim Kelompok 4.</p>
+  <p class="lead">Sebagai bentuk transparansi akademik, berikut dokumentasi pemanfaatan AI dalam penyusunan struktur, materi, dan revisi kode website Sport Safe. Seluruh informasi kesehatan dan kode telah ditinjau ulang oleh tim Kelompok 4.</p>
   <div class="table-wrap">
     <table>
       <thead>
         <tr>
           <th>No</th>
-          <th>Tanggal / Tahap</th>
+          <th>Tahap</th>
           <th>Alat AI</th>
           <th>Ringkasan Prompt &amp; Tujuan</th>
           <th>Hasil &amp; Verifikasi Tim</th>
@@ -463,8 +484,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
           <td>2</td>
           <td>Revisi UAS<br><span class="badge">Konten</span></td>
           <td>Gemini</td>
-          <td>Melengkapi artikel yang belum selesai (detail set/repetisi, tips progressive overload, penjelasan DOMS, takaran protein per 100g) agar siap dipresentasikan.</td>
-          <td>Konten diperluas dan bahasanya disesuaikan untuk pemula. Dicek ulang agar selaras dengan panduan Kemenkes, WHO, dan ACSM.</td>
+          <td>Melengkapi seluruh artikel (progressive overload, talk test, peregangan dinamis vs statis, protokol RICE &amp; red flags, simulasi protein harian).</td>
+          <td>Konten diperluas untuk kebutuhan presentasi. Dicek ulang agar selaras dengan panduan Kemenkes, WHO, dan ACSM.</td>
         </tr>
         <tr>
           <td>3</td>
@@ -475,65 +496,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
         </tr>
         <tr>
           <td>4</td>
-          <td>Revisi UAS<br><span class="badge">Dokumen</span></td>
+          <td>Revisi UAS<br><span class="badge">UI &amp; Responsif</span></td>
           <td>Gemini</td>
-          <td>Membuat tabel Log AI dan pembagian peran presentasi UAS untuk 5 anggota (Wandira, Annisa, Naila, Arlita, Zeva).</td>
-          <td>Tabel integrasi langsung di website agar mudah ditampilkan saat presentasi UAS di kelas.</td>
-        </tr>
-      </tbody>
-    </table>
-  </div>
-</div></section>
-
-<section id="presentasi"><div class="wrap">
-  <h2>Pembagian peran presentasi UAS</h2>
-  <p class="lead">Kelompok 4 — <strong>sport-safe.netlify.app</strong>. Estimasi durasi presentasi 10–12 menit (masing-masing anggota ±2 menit) agar seluruh anggota tampil dan berkontribusi merata.</p>
-  <div class="table-wrap">
-    <table>
-      <thead>
-        <tr>
-          <th>Urutan</th>
-          <th>Anggota</th>
-          <th>Peran &amp; Bagian Materi</th>
-          <th>Poin Utama yang Disampaikan</th>
-          <th>Estimasi</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td>1</td>
-          <td><strong>Wandira</strong><br><small>Wandira Stevany L.</small></td>
-          <td>Pembuka &amp; Konsep<br><span class="badge">Hero &amp; Jadwal</span></td>
-          <td>Menjelaskan latar belakang Sport Safe, target audiens pemula, serta alur jadwal latihan mingguan 4 hari dan konsep <em>progressive overload</em>.</td>
-          <td>±2 menit</td>
-        </tr>
-        <tr>
-          <td>2</td>
-          <td><strong>Annisa</strong><br><small>Annisa Putri A.</small></td>
-          <td>Materi Inti 1<br><span class="badge">Latihan &amp; Pemanasan</span></td>
-          <td>Memaparkan 4 jenis latihan (beban, bodyweight, kardio, mobilitas) serta 3 tahap pemanasan dan rujukan ACSM/WHO.</td>
-          <td>±2 menit</td>
-        </tr>
-        <tr>
-          <td>3</td>
-          <td><strong>Naila</strong><br><small>Naila Khairunnisa</small></td>
-          <td>Materi Inti 2<br><span class="badge">Cedera (Demo Tab)</span></td>
-          <td>Mendemonstrasikan fitur tab interaktif penanganan cedera (RICE untuk keseleo, DOMS, kram, nyeri lutut) dan peringatan medis.</td>
-          <td>±2 menit</td>
-        </tr>
-        <tr>
-          <td>4</td>
-          <td><strong>Arlita</strong><br><small>Arlita Ramongkap</small></td>
-          <td>Materi Inti 3<br><span class="badge">Pemulihan &amp; Nutrisi</span></td>
-          <td>Menjelaskan pentingnya tidur, hidrasi, pendinginan, serta perhitungan kebutuhan protein harian 1,2–1,6 g/kg BB beserta sumbernya.</td>
-          <td>±2 menit</td>
-        </tr>
-        <tr>
-          <td>5</td>
-          <td><strong>Zeva</strong><br><small>Javier Zeva Pratama</small></td>
-          <td>Penutup &amp; Teknis<br><span class="badge">Log AI, Rujukan &amp; Q&amp;A</span></td>
-          <td>Menjelaskan transparansi Log AI, rujukan ilmiah, deploy Netlify (<em>sport-safe.netlify.app</em>), menutup presentasi, dan memandu sesi tanya jawab.</td>
-          <td>±2 menit</td>
+          <td>Memperbarui logo kotak biru SS, menambahkan menu burger responsif, serta merapikan tampilan halaman.</td>
+          <td>Kode diuji di desktop &amp; mobile sebelum di-deploy ke Netlify (sport-safe.netlify.app).</td>
         </tr>
       </tbody>
     </table>
@@ -548,7 +514,6 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
       <div class="avatar">AP</div>
       <h3>Annisa Putri Ayutasya</h3>
       <span class="role">Personal Trainer &amp; Cofounder</span>
-      <span class="task">Presentasi: Jenis Latihan &amp; Pemanasan</span>
       <span class="tel">081388902007</span>
       <a class="btn" href="https://wa.me/6281388902007" target="_blank" rel="noopener">Chat WhatsApp</a>
     </div>
@@ -556,7 +521,6 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
       <div class="avatar">WS</div>
       <h3>Wandira Stevany Latupeirissa</h3>
       <span class="role">Personal Trainer &amp; Cofounder</span>
-      <span class="task">Presentasi: Pembuka, Konsep &amp; Jadwal</span>
       <span class="tel">087871219128</span>
       <a class="btn" href="https://wa.me/6287871219128" target="_blank" rel="noopener">Chat WhatsApp</a>
     </div>
@@ -564,21 +528,18 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
       <div class="avatar">JZ</div>
       <h3>Javier Zeva Pratama</h3>
       <span class="role">Personal Trainer &amp; Cofounder</span>
-      <span class="task">Presentasi: Log AI, Deploy &amp; Penutup</span>
       <span class="soon">Nomor kontak segera tersedia</span>
     </div>
     <div class="person">
       <div class="avatar">AR</div>
       <h3>Arlita Ramongkap</h3>
       <span class="role">Personal Trainer &amp; Cofounder</span>
-      <span class="task">Presentasi: Pemulihan &amp; Nutrisi Protein</span>
       <span class="soon">Nomor kontak segera tersedia</span>
     </div>
     <div class="person">
       <div class="avatar">NK</div>
       <h3>Naila Khairunnisa</h3>
       <span class="role">Personal Trainer &amp; Cofounder</span>
-      <span class="task">Presentasi: Demo Cedera &amp; Peringatan Medis</span>
       <span class="soon">Nomor kontak segera tersedia</span>
     </div>
   </div>
